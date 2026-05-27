@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Registration Form - GOVT ITI TILDA-NEORA</title>
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #ff0101;
+            --success-color: #16a34a; /* Professional Green Color */
+            --success-hover: #15803d; /* Darker Green for Hover Effect */
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-container {
+            background-color: var(--card-bg);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-top: 8px solid var(--primary-color);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            font-size: 24px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .header h2 {
+            color: var(--secondary-color);
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .header p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-size: 16px;
+            font-weight: 600;
+            margin: 25px 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--border-color);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: #475569;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            padding: 10px 14px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #fff;
+            color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            cursor: pointer;
+            color: #475569;
+        }
+
+        .checkbox-label input {
+            margin-right: 10px;
+            width: 16px;
+            height: 16px;
+            accent-color: var(--primary-color);
+        }
+
+        .submit-btn {
+            background-color: var(--success-color); /* Changed to Green */
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 35px;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: var(--success-hover); /* Darker Green Hover */
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98); /* Slight click effect */
+        }
+
+        /* Responsive Settings */
+        @media (max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .full-width {
+                grid-column: span 1;
+            }
+            .form-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <div class="header">
+        <h1>GOVT ITI TILDA-NEORA (KOHKA)</h1>
+        <h2>Alumni Registration Form</h2>
+        <p>Stay connected with your Alma Mater. Please fill out your details below.</p>
+    </div>
+
+    <form action="https://formsubmit.co/ckurrey906@gmail.com" method="POST">
+        
+        <!--Hidden settings-->
+        <input type="hidden" name="_captcha" value="false">
+         <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_subject" value="new alumni Registration form">
+           <input type="hidden" name="_next" value="thankyou.html">
+        <!-- 1. Personal Information -->
+        <div class="section-title">1. Personal Information</div>
+        <div class="form-grid">
+            <div class="form-group full-width">
+                <label for="firstname">First Name *</label>
+                <input type="text" id="firstname" name="firstname" required placeholder="Enter your First name"
+                oninput="this.value=this.value.replace(/[^A-Za-z\s]/g,'')"
+                title="Only letters are allowed">
+          <label for="lastname">Last Name *</label>
+  <input type="text" id="lastname" name="lastname" required placeholder="Enter your Last name"
+  oninput="this.value=this.value.replace(/[^A-Za-z\s]/g,'')"
+  title="Only letters are allowed">
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender *</label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled selected>Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group full-width">
+                <label for="address">Current Address *</label>
+                <textarea id="address" name="address" rows="3" required placeholder="Street address, Village/City, District, PIN Code"></textarea>
+            </div>
+        </div>
+
+        <!-- 2. Contact Details -->
+        <div class="section-title">2. Contact Details</div>
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="tel" id="mobile" name="mobile" required placeholder="Enter 10 digit mobile number" 
+                maxlength="10"
+                oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+                pattern="[0-9]{10}">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="example@domain.com">
+            </div>
+        </div>
+
+        <!-- 3. Academic Details -->
+        <div class="section-title">3. ITI Academic Details</div>
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="trade">ITI Trade Completed *</label>
+                <input type="text" id="trade" name="trade" required placeholder="e.g., Electrician, Fitter, COPA, Welder">
+            </div>
+            <div class="form-group">
+                <label for="session">Academic Session *</label>
+                <input type="text" id="session" name="session" required placeholder="e.g., 2022-2024">
+            </div>
+            <div class="form-group">
+                <label for="passing_year">Year of Passing *</label>
+                <input type="number" id="passing_year" name="passing_year" min="2012" max="2030" required placeholder="e.g., 2026">
+            </div>
+            <div class="form-group">
+                <label for="roll_no">Roll Number / Registration No.</label>
+                <input type="tel" id="roll number" name="roll number" required placeholder="iti roll number" 
+maxlength="14"
+oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+pattern="[0-9]{14}">
+            </div>
+        </div>
+
+        <!-- 4. Professional Details -->
+        <div class="section-title">4. Professional Details</div>
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="status">Current Employment Status *</label>
+                <select id="status" name="status" required>
+                    <option value="" disabled selected>Select Status</option>
+                    <option value="employed">Employed (Job)</option>
+                    <option value="business">Self-Employed / Business Owner</option>
+                    <option value="apprenticeship">Apprenticeship</option>
+                    <option value="higher_studies">Higher Studies (Polytechnic/CITS/CTI)</option>
+                    <option value="unemployed">Looking for Job</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="company">Company / Organization Name</label>
+                <input type="text" id="company" name="company" placeholder="e.g., Railways, NTPC, Private Ltd.">
+            </div>
+            <div class="form-group">
+                <label for="designation">Current Designation / Role</label>
+                <input type="text" id="designation" name="designation" placeholder="e.g., Technician, Supervisor, Owner">
+            </div>
+            <div class="form-group">
+                <label for="linkedin">LinkedIn / Social Profile Link</label>
+                <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com">
+            </div>
+        </div>
+
+        <!-- 5. Alumni Contribution -->
+        <div class="section-title">5. Alumni Contribution</div>
+        <div class="form-group">
+            <label>How would you like to support ITI Tilda-Neora students?</label>
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="contribution[]" value="guidance"> Job Guidance & Mentorship for Juniors
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" name="contribution[]" value="placement"> Informing about Campus Placement / Apprenticeship
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" name="contribution[]" value="events"> Participating in Alumni Meets & Events
+                </label>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn">Submit Registration</button>
+    </form>
+</div>
+
+</body>
+</html>
